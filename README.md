@@ -6,6 +6,7 @@
 
 | project | what it does | |
 | --- | --- | --- |
-| [**ricepaper**](https://duckerssss.github.io/ricepaper/) | SFW-only wallpaper finder and downloader, Rust + Slint | [repo](https://github.com/duckerssss/ricepaper) |
-| [**squadcall**](https://duckerssss.github.io/squadcall/) | Linux tray app for Matrix group calls with native voice and video | [repo](https://github.com/duckerssss/squadcall) |
-| [**skolklient**](https://duckerssss.github.io/skolklient/) | Local InfoMentor client, proof of concept | [repo](https://github.com/duckerssss/skolklient) |
+| [**quire**](https://duckerssss.github.io/quire/) | A markdown notes app and editor that opens in ~10 ms. Native on Linux (Wayland) and macOS. Early alpha. | [repo](https://github.com/duckerssss/quire) |
+| [**squadcall**](https://duckerssss.github.io/squadcall/) | Linux tray app for Matrix (MatrixRTC) group calls: native LiveKit voice/video, call panel, game overlay | [repo](https://github.com/duckerssss/squadcall) |
+| [**ricepaper**](https://duckerssss.github.io/ricepaper/) | Small, fast, SFW-only wallpaper finder and downloader in Rust + Slint | [repo](https://github.com/duckerssss/ricepaper) |
+| [**skolklient**](https://duckerssss.github.io/skolklient/) | Local InfoMentor client. | [repo](https://github.com/duckerssss/skolklient) |
